@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760">
+  <rect width="1280" height="760" fill="#101317"/>
+
+  <rect x="0" y="0" width="1280" height="54" fill="#171c22"/>
+  <text x="28" y="35" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#e9eef4">Highspeed ADC Virtual Oscilloscope</text>
+  <circle cx="1188" cy="27" r="6" fill="#2dd4bf"/>
+  <text x="1205" y="33" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#b6c2cf">Connected</text>
+
+  <rect x="22" y="76" width="252" height="656" rx="8" fill="#181f26" stroke="#2b3540"/>
+  <text x="42" y="110" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#93a4b7">Serial</text>
+  <rect x="42" y="128" width="92" height="34" rx="5" fill="#232c36" stroke="#3a4653"/>
+  <text x="58" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#e9eef4">COM3</text>
+  <rect x="146" y="128" width="88" height="34" rx="5" fill="#232c36" stroke="#3a4653"/>
+  <text x="161" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#e9eef4">115200</text>
+  <rect x="42" y="178" width="192" height="38" rx="5" fill="#2563eb"/>
+  <text x="96" y="203" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#ffffff">Start Capture</text>
+
+  <text x="42" y="260" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#93a4b7">Acquisition</text>
+  <text x="42" y="294" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#708194">Mode</text>
+  <rect x="122" y="274" width="112" height="30" rx="5" fill="#232c36" stroke="#3a4653"/>
+  <text x="148" y="294" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#e9eef4">Burst</text>
+  <text x="42" y="334" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#708194">Samples</text>
+  <rect x="122" y="314" width="112" height="30" rx="5" fill="#232c36" stroke="#3a4653"/>
+  <text x="148" y="334" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#e9eef4">4096</text>
+  <text x="42" y="374" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#708194">Format</text>
+  <rect x="122" y="354" width="112" height="30" rx="5" fill="#232c36" stroke="#3a4653"/>
+  <text x="141" y="374" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#e9eef4">55-H-L</text>
+
+  <text x="42" y="430" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#93a4b7">Measurements</text>
+  <rect x="42" y="452" width="192" height="64" rx="6" fill="#111820" stroke="#2b3540"/>
+  <text x="58" y="477" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#708194">Vpp / codes</text>
+  <text x="58" y="502" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#e9eef4">3182</text>
+  <rect x="42" y="530" width="192" height="64" rx="6" fill="#111820" stroke="#2b3540"/>
+  <text x="58" y="555" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#708194">Frequency</text>
+  <text x="58" y="580" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#e9eef4">63.5 kHz</text>
+  <rect x="42" y="608" width="192" height="64" rx="6" fill="#111820" stroke="#2b3540"/>
+  <text x="58" y="633" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#708194">Mean</text>
+  <text x="58" y="658" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#e9eef4">2047.8</text>
+
+  <rect x="300" y="76" width="958" height="560" rx="8" fill="#0b1015" stroke="#2b3540"/>
+  <text x="324" y="112" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#93a4b7">ADC Waveform</text>
+  <text x="1112" y="112" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#708194">Batch #128</text>
+
+  <g stroke="#1f2933" stroke-width="1">
+    <line x1="334" y1="154" x2="1228" y2="154"/>
+    <line x1="334" y1="229" x2="1228" y2="229"/>
+    <line x1="334" y1="304" x2="1228" y2="304"/>
+    <line x1="334" y1="379" x2="1228" y2="379"/>
+    <line x1="334" y1="454" x2="1228" y2="454"/>
+    <line x1="334" y1="529" x2="1228" y2="529"/>
+    <line x1="334" y1="154" x2="334" y2="529"/>
+    <line x1="483" y1="154" x2="483" y2="529"/>
+    <line x1="632" y1="154" x2="632" y2="529"/>
+    <line x1="781" y1="154" x2="781" y2="529"/>
+    <line x1="930" y1="154" x2="930" y2="529"/>
+    <line x1="1079" y1="154" x2="1079" y2="529"/>
+    <line x1="1228" y1="154" x2="1228" y2="529"/>
+  </g>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#5f7083">
+    <text x="304" y="158">4095</text>
+    <text x="311" y="308">2048</text>
+    <text x="327" y="532">0</text>
+    <text x="334" y="556">0</text>
+    <text x="610" y="556">1024</text>
+    <text x="760" y="556">2048</text>
+    <text x="909" y="556">3072</text>
+    <text x="1199" y="556">4096</text>
+  </g>
+
+  <polyline fill="none" stroke="#2dd4bf" stroke-width="2.5"
+    points="334,304 348,280 363,256 378,233 393,213 408,196 423,184 438,176 453,174 468,177 483,187 498,201 513,220 528,242 543,266 558,291 573,316 588,340 603,362 618,381 633,395 648,404 663,407 678,404 693,395 708,381 723,362 738,340 753,316 768,291 783,266 798,242 813,220 828,201 843,187 858,177 873,174 888,176 903,184 918,196 933,213 948,233 963,256 978,280 993,304 1008,328 1023,352 1038,375 1053,395 1068,412 1083,424 1098,432 1113,434 1128,431 1143,421 1158,407 1173,388 1188,366 1203,342 1218,317 1228,304"/>
+  <polyline fill="none" stroke="#60a5fa" stroke-width="1.8" opacity="0.7"
+    points="334,310 348,296 363,281 378,266 393,250 408,236 423,224 438,216 453,212 468,214 483,220 498,231 513,245 528,262 543,281 558,300 573,320 588,339 603,356 618,370 633,381 648,387 663,389 678,385 693,377 708,365 723,351 738,335 753,320 768,305 783,292 798,281 813,273 828,269 843,269 858,274 873,284 888,298 903,314 918,332 933,350 948,368 963,383 978,396 993,404 1008,407 1023,404 1038,396 1053,383 1068,366 1083,346 1098,325 1113,303 1128,281 1143,261 1158,244 1173,231 1188,222 1203,218 1218,219 1228,224"/>
+
+  <rect x="300" y="660" width="958" height="72" rx="8" fill="#181f26" stroke="#2b3540"/>
+  <text x="324" y="690" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#708194">Status</text>
+  <text x="324" y="716" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#e9eef4">Receiving burst data: 4096 samples/frame, binary UART protocol 0x55 + high + low</text>
+  <rect x="1010" y="684" width="96" height="30" rx="5" fill="#232c36" stroke="#3a4653"/>
+  <text x="1032" y="704" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#e9eef4">Save CSV</text>
+  <rect x="1120" y="684" width="96" height="30" rx="5" fill="#232c36" stroke="#3a4653"/>
+  <text x="1146" y="704" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#e9eef4">FFT</text>
+</svg>

@@ -1,0 +1,58 @@
+# Vivado generated/project-local files
+.Xil/
+*.jou
+*.log
+*.str
+*.backup.*
+*.wdb
+*.wcfg
+*.pb
+*.rpt
+*.dcp
+*.bit
+*.bin
+*.ltx
+*.mcs
+*.mmi
+*.prm
+*.xsa
+*.xpe
+*.html
+*.xml
+*.zip
+
+# Vivado output directories that can be regenerated
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+
+# Keep source-controlled IP configuration files
+!highspeed_adc.srcs/**/*.xci
+
+# Python/local tooling
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+python_packages/
+pip_tmp/
+.tmp/
+
+# Local assistant/editor state
+.claude/
+
+# OS/editor temporary files
+Thumbs.db
+.DS_Store
+~$*
+
+# Generated analysis/artifacts
+netlist/*.json
+netlist/*.log
+netlist/*.ys
+output/
+cdc_err.txt
+cdc_out.txt
